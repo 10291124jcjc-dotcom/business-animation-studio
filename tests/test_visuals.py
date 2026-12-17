@@ -50,6 +50,22 @@ class VisualReview(unittest.TestCase):
                      "missing shots", "missing review"):
             self.assertIn(item, notes)
 
+    def test_real_portraits_need_a_photo_date_and_source(self):
+        for ref, hint in [("previous cartoon.mp4", "recent real photo"),
+                          ("https://example.org/2026-01-15/event", "capture date"),
+                          ("photo=2026-02-30 art/person.jpg", "invalid photo"),
+                          ("photo=2026-01-15", "photo source"),
+                          ("photo=2026-01-15 old-film.mp4", "photo source")]:
+            with self.subTest(reference=ref):
+                self.write(dict(kind="real", reference=ref))
+                self.assertIn(hint, " ".join(visuals.review(self.project)))
+
+    def test_multiple_dated_real_photo_sources(self):
+        self.write(dict(kind="real", reference="photo=2026-01-11 art/press photo.webp | "
+                                               "photo=2026-01-12 https://example.org/event"))
+        self.assertEqual(visuals.review(self.project), [])
+        self.assertEqual(visuals.remember_cast(self.project), 0)
+
     def test_bad_csv(self):
         for data in ("id,kind\nV1,real\n", ",".join(self.role) + "\nV1,ordinary\n",
                      ",".join(self.role) + '\nV1,"bad quote'):
@@ -98,6 +114,7 @@ class VisualReview(unittest.TestCase):
         guest["reason"] = "Same coach in the return game"
         others = [dict(id="V" + str(i), kind=k) for i, k in
                   enumerate(("real", "brand", "place", "prop", "motion"), 3)]
+        others[0]["reference"] = "photo=2026-01-10 art/guest.jpg"
         self.write({}, guest, *others)
         self.assertEqual(visuals.remember_cast(self.project), 2)
         saved = self.history.read_bytes()

@@ -2,6 +2,7 @@
 """Check shot references and cast reuse. Register adopted designs with --remember-cast."""
 import argparse
 import csv
+from datetime import date
 from pathlib import Path
 import re
 import sys
@@ -31,6 +32,26 @@ def _rows(path, columns, issues, *, allow_extra=False):
                     yield reader.line_num, row
         except csv.Error as exc:
             issues.append(f"{path}, row {reader.line_num}: {exc}")
+
+
+def _photo_notes(reference, where):
+    """Check the declared capture date and source, without treating a URL's date as a photo date."""
+    entries = [s.strip() for s in reference.split("|") if s.strip().startswith("photo=")]
+    if not entries:
+        yield f"{where}: add a recent real photo with capture date and source (photo=YYYY-MM-DD URL)"
+        return
+    for entry in entries:
+        parts = entry[6:].split(maxsplit=1)
+        try:
+            if not parts or date.fromisoformat(parts[0]).isoformat() != parts[0]:
+                raise ValueError
+        except ValueError:
+            yield f"{where}: invalid photo capture date, use YYYY-MM-DD"
+        if len(parts) < 2 or not re.match(
+            r"(?:https?://[^/\s]+(?:/\S*)?$|.+\.(?:png|jpeg|jpg|webp|avif|heic|tiff?|bmp)$)",
+            parts[1], re.IGNORECASE
+        ):
+            yield f"{where}: add a photo source URL or local image path"
 
 
 def _check(project, history):
@@ -74,6 +95,8 @@ def _check(project, history):
         for shot in row["shots"].split():
             if shot not in shots:
                 issues.append(f"{where}: unknown shot {shot}")
+        if kind == "real":
+            issues.extend(_photo_notes(row["reference"], where))
         if kind not in {"ordinary", "recurring"}:
             continue
         design = row["design"].casefold()

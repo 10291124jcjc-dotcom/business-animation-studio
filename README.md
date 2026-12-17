@@ -44,7 +44,7 @@ python3 scripts/reference.py references/buffett/Buffett-1080p.mp4 --at B123 --st
 
 ## 开新一集时检查人物和品牌
 
-普通配角逐集重新选，保留频道笔触和动作控制。逐公司查证事件发生时的标志与负责人，按剧情安排出镜。对照真实页面、信件或现场资料，复看文字、操作反馈和人物动作。见[选角和画面核对](references/visuals.md)、[示例登记表](examples/plan/visuals.csv)和[往期角色](assets/cast-history.csv)。
+每位真实人物出图前，先主动搜近期真人照片并核实拍摄日期、身份与来源。旧片只供美术风格参考。出图后遮住姓名与标志对照照片，确认能认出来。普通配角逐集重新选，保留频道笔触和动作控制。逐公司查证事件发生时的标志与负责人，按剧情安排出镜。对照真实页面、信件或现场资料，复看文字、操作反馈和人物动作。见[选角和画面核对](references/visuals.md)、[示例登记表](examples/plan/visuals.csv)和[往期角色](assets/cast-history.csv)。
 
 ```sh
 python3 scripts/visuals.py examples/plan
