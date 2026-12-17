@@ -4,7 +4,7 @@
 
 从一条正在发展的新闻出发，把一笔真实的生意变成观众能看懂的选择。用一张报价单、一根变化的计数器或一枚消失的硬币，让角色亲自演出后果。
 
-[进入 Skill](SKILL.md) · [逐段看片](references/buffett/README.md) · [选题和编剧](references/story.md) · [表演与声音](references/directing.md) · [制作与质检](references/production.md)
+[进入 Skill](SKILL.md) · [逐段看片](references/buffett/README.md) · [选题和编剧](references/story.md) · [表演与声音](references/directing.md) · [选角与视觉核对](references/visuals.md) · [制作与质检](references/production.md)
 
 ## 参考成片
 
@@ -41,6 +41,16 @@ python3 scripts/reference.py references/buffett/Buffett-1080p.mp4 --at B123 --st
 > 用 $business-animation-studio 从定稿做到前 60 秒。参考巴菲特片开头的角色互动和黑底转折，给我 B 版配音、试听文件和可播放样片。
 
 > 用 $business-animation-studio 检查这条片。逐处列出同场景同动作、音画断点和字幕剧透。修完后复测并导出 1080p。
+
+## 开新一集时检查人物和品牌
+
+普通配角逐集重新选，保留频道笔触和动作控制。逐公司查证事件发生时的标志与负责人，按剧情安排出镜。对照真实页面、信件或现场资料，复看文字、操作反馈和人物动作。见[选角和画面核对](references/visuals.md)、[示例登记表](examples/plan/visuals.csv)和[往期角色](assets/cast-history.csv)。
+
+```sh
+python3 scripts/visuals.py examples/plan
+```
+
+新项目的 `visuals.csv` 随模板生成。构建时会报告跨集造型编号冲突和未复核项。此检查不识别图片中的人脸，仍需人工对比。选角采用后，在自己的项目上运行 `python3 scripts/visuals.py ../episode-01 --remember-cast`，将新角色登记到同级的 `cast-history.csv`。
 
 ## 跑通一个小场景
 

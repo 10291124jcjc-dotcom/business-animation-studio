@@ -17,6 +17,7 @@ python3 scripts/episode.py new ../episode-01 --title "Working Title"
 | assets.csv | A 编号。name 写版本或文件名，continuity 写识别点、授权依据与范围。rights 为 own、licensed、supplied、public-domain。supplied 只说明取得方式，另核实能否发布。 |
 | shots.csv | S 编号。24 fps 从 0 起，区间含入点、不含出点，覆盖整个成片。插入黑卡、结尾、留白也占帧。每行一个主问题。place、framing、action 用稳定词汇。before、after、trigger、sound 记录前后局面、触发点和声音，无声音写 silence。return_reason 与 chapter_en 可空。 |
 | record.csv | C 编号。role 为演员码，start_frame 为剪辑入点，en 为显示英文，evidence 指向证据。每个 ID 对应 takes/C1.wav 等单句录音。 |
+| visuals.csv | 人物、品牌、场景、道具与表演。填写造型或素材编号、关联镜号、来源、人工复核结果和例外原因。见[填写说明](visuals.md)。 |
 | cues.csv | C 编号。一行一条字幕，起止为整数毫秒，换行可用竖线。与分镜分表，同一句可跨镜。估计用 draft，核实音轨后用 measured。无声动作不编造对白。 |
 | repairs.csv | R 编号。版本、位置、观察到的症状、改动和复查结果。空结果视为未完成。 |
 
@@ -32,6 +33,8 @@ python3 scripts/episode.py build examples/plan --lock --out ../locked-test
 第一条命令读 record.csv 和 takes/ 中的单声道 16 位 PCM WAV。采样率统一用 24000 或 48000 Hz。用真实文件长度排出 `dry.wav`、`times.json`、按每帧能量换算的 `mouths.json` 和 `cues.csv`。默认字幕多留至多 150 毫秒，不越过下一句。重叠、越界和无声录音会报错。口型只反映开合程度。实听修正句尾、吸气、笑声和英文断句，检查后把生成的 cues.csv 放回项目。录音和效果分轨留底。
 
 第二条命令从项目表导出带说话者和不带标记的两份英文稿、时间轴、检查报告、章节草稿和英文字幕。示例两张表已配好。未锁定时去掉 `--lock`，仅作试排。带此参数会检查必填项、时间连续性、ID、证据和实测标记，无法验证来源内容、人物授权或笑点。输出请用新目录，避免把不同剪辑的文件混用。字幕显示时间与实听不合时先修正再导出。
+
+建项目时自动带上 `visuals.csv`。较老的项目仍可构建，续做时从模板补表。运行 `python3 scripts/visuals.py ../episode-01` 单独检查。构建也会在 `editorial_review` 中提示未复核、未知镜号或跨集撞号。脚本只看登记资料，仍需人工复核画面。成片采用后再加 `--remember-cast` 保存新角色。频道历史和具体项目一起备份。
 
 ## 3　做场面并合成
 

@@ -9,6 +9,11 @@ import shutil
 import sys
 from collections import Counter, defaultdict
 
+if __package__:
+    from . import visuals
+else:
+    import visuals
+
 HERE = Path(__file__).resolve().parents[1]
 TABLES = {
     "evidence": "id,kind,source,date,locator,claim_en,limit,checked",
@@ -126,6 +131,7 @@ def build(root, lock=False, output=None):
     for row in data["repairs"]:
         if not row["retest"]:
             review.append(row["id"] + ": retest pending")
+    review.extend(visuals.review(root))
     summary = dict(fps=24, frames=end, seconds=end/24, shots=len(shots), captions=len(cues),
                    speech_by_cue_count=Counter(c["speaker"] for c in cues),
                    lock_blockers=issues, editorial_review=review)

@@ -36,6 +36,17 @@ class Studio(unittest.TestCase):
         with self.assertRaises(FileExistsError):
             episode.init(self.work/"new","No overwrite")
 
+    def test_cast_warnings_in_build(self):
+        sheet = self.project / "visuals.csv"
+        sheet.write_text("id,kind,subject,design,shots,reference,review,reason\n"
+                         "V1,ordinary,New reporter,studio-sales-v1,S1,sketch,pending,\n",
+                         encoding="utf-8")
+        report = episode.build(self.project)
+        warnings = "\n".join(report["editorial_review"])
+        self.assertIn("studio-sales-v1 reused", warnings)
+        self.assertIn("review pending", warnings)
+        self.assertEqual(report["lock_blockers"], [])
+
     def test_current_plan(self):
         report=episode.build(self.project,True)
         self.assertEqual((report["frames"],report["shots"],report["captions"]),(444,10,10))

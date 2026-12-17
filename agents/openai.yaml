@@ -1,4 +1,4 @@
 interface:
   display_name: "英文商业动画工作室"
   short_description: "从当下的 AI、科技与金融事件提炼冲突，制作英文商业动画，逐镜核对声音、重复场景和交付文件"
-  default_prompt: "用 $business-animation-studio 做一期英文商业动画。先找最新可核实的转折，用巴菲特参考片校准开场和节奏，给我英文台词与中文制作说明。"
+  default_prompt: "用 $business-animation-studio 做一期英文商业动画。先找最新可核实的转折，用巴菲特参考片校准开场和节奏，逐集设计普通角色，按剧情选择当事人、准确标志和可读证据，给我英文台词与中文制作说明。"

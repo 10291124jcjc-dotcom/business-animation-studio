@@ -1,0 +1,6 @@
+id,kind,subject,design,shots,reference,review,reason
+V1,ordinary,Salesman,studio-sales-v1,S1 S7 S10,示范片销售的上梳黑发与青绿色西装,见示范片的开场和庆祝段,同一教学样片的原始角色
+V2,ordinary,Manager,studio-manager-v1,S2 S4 S9 S10,示范片经理的侧分发与耳后铅笔,见示范片问价和关开关段,同一教学样片的原始角色
+V3,place,Scrappy AI,customer-office,S1 S2 S4 S6 S7 S9 S10,虚构教学办公室,对照 examples/customer/stills.jpg,不对应真实公司
+V4,prop,Per-customer cost,meter-cost,S3 S5 S8,每人每月收入与成本的教学算例,收入 10 美元和成本 12 美元分别可读,
+V5,motion,Ad switch,switch-off,S10,examples/customer/scene.cjs,对照结尾关广告与提示音的先后顺序,
