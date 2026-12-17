@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+*.mp4
+*.mov
+*.zip
+*.tmp
+.env
+.env.*
+.venv/
+node_modules/
+out/
+work/

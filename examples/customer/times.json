@@ -1,0 +1,62 @@
+[
+  [
+    4,
+    50,
+    "S",
+    "We got our first paying customer!"
+  ],
+  [
+    54,
+    86,
+    "M",
+    "How much are we charging?"
+  ],
+  [
+    91,
+    124,
+    "S",
+    "Ten dollars a month."
+  ],
+  [
+    128,
+    149,
+    "M",
+    "And the servers?"
+  ],
+  [
+    156,
+    200,
+    "S",
+    "Twelve dollars. Per customer."
+  ],
+  [
+    211,
+    248,
+    "M",
+    "So we lose two bucks a month."
+  ],
+  [
+    253,
+    304,
+    "S",
+    "Not anymore. We just hit a thousand!"
+  ],
+  [
+    317,
+    336,
+    "M",
+    "Customers?"
+  ],
+  [
+    342,
+    355,
+    "S",
+    "Yeah!"
+  ],
+  [
+    376,
+    400,
+    "M",
+    "Turn off the ads."
+  ]
+]

@@ -1,0 +1,11 @@
+id,role,start_frame,en,evidence
+C1,S,4,We got our first paying customer!,E3
+C2,M,54,How much are we charging?,E3
+C3,S,91,Ten dollars a month.,E1
+C4,M,128,And the servers?,E3
+C5,S,156,Twelve dollars. Per customer.,E1
+C6,M,211,So we lose two bucks a month.,E2
+C7,S,253,Not anymore. We just hit a thousand!,E2 E3
+C8,M,317,Customers?,E3
+C9,S,342,Yeah!,E3
+C10,M,376,Turn off the ads.,E3

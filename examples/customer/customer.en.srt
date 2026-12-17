@@ -1,0 +1,39 @@
+1
+00:00:00,167 --> 00:00:02,233
+We got our first paying customer!
+
+2
+00:00:02,250 --> 00:00:03,696
+How much are we charging?
+
+3
+00:00:03,792 --> 00:00:05,307
+Ten dollars a month.
+
+4
+00:00:05,333 --> 00:00:06,356
+And the servers?
+
+5
+00:00:06,500 --> 00:00:08,468
+Twelve dollars. Per customer.
+
+6
+00:00:08,792 --> 00:00:10,442
+So we lose two bucks a month.
+
+7
+00:00:10,542 --> 00:00:12,810
+Not anymore. We just hit a thousand!
+
+8
+00:00:13,208 --> 00:00:14,117
+Customers?
+
+9
+00:00:14,250 --> 00:00:14,936
+Yeah!
+
+10
+00:00:15,667 --> 00:00:16,811
+Turn off the ads.

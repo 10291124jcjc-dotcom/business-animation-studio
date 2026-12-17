@@ -1,0 +1,4 @@
+id,kind,source,date,locator,claim_en,limit,checked
+E1,example,Original fictional training case,demo,fixed assumptions,Plan $10 a month. Servers $12 per customer per month.,Every customer buys one plan. Ignore other costs. No volume discounts.,yes
+E2,estimate,E1,demo,(10-12) × customers,"One customer costs us $2 more than we charge. One thousand cost us $2,000 more.",Monthly gap before any other costs. The sales rep is mistaken about scale.,yes
+E3,drama,Original fictional dialogue,demo,roles S and M,Sales wants growth. The manager notices a loss.,Fictional. No real company or quote.,yes

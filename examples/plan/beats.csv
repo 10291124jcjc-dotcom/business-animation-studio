@@ -1,0 +1,3 @@
+id,question_en,answer_en,decision,consequence,payoff_shot
+Q1,Is one paying customer good news?,The server costs two dollars more than the plan.,经理要算单客成本,一个订单多亏两美元,S6
+Q2,Does volume rescue the deal?,At these prices the gap gets bigger.,销售把一千位客户当作好消息,经理关广告，提示音又响,S10

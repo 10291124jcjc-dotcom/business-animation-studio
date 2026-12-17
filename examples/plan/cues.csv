@@ -1,0 +1,11 @@
+id,in_ms,out_ms,speaker,en,evidence,timing
+C1,167,2233,S,We got our first paying customer!,E3,measured
+C2,2250,3696,M,How much are we charging?,E3,measured
+C3,3792,5307,S,Ten dollars a month.,E1,measured
+C4,5333,6356,M,And the servers?,E3,measured
+C5,6500,8468,S,Twelve dollars. Per customer.,E1,measured
+C6,8792,10442,M,So we lose two bucks a month.,E2,measured
+C7,10542,12810,S,Not anymore. We just hit a thousand!,E2 E3,measured
+C8,13208,14117,M,Customers?,E3,measured
+C9,14250,14936,S,Yeah!,E3,measured
+C10,15667,16811,M,Turn off the ads.,E3,measured

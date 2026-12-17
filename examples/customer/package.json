@@ -1,0 +1,16 @@
+{
+  "name": "customer-scene",
+  "private": true,
+  "version": "1.0.0",
+  "description": "An 18.5-second fictional business cartoon with a shared audio track and two camera treatments",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "render": "node render.cjs",
+    "stills": "node render.cjs stills"
+  },
+  "dependencies": {
+    "@expo-google-fonts/barlow-condensed": "0.4.1",
+    "@expo-google-fonts/lilita-one": "0.4.1",
+    "@napi-rs/canvas": "0.1.80"
+  }
+}

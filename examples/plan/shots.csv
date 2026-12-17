@@ -1,0 +1,11 @@
+id,in_frame,out_frame,beat,place,framing,action,before,after,trigger,sound,assets,return_reason,chapter_en
+S1,0,53,Q1,office,wide,celebrate,零,第一位客户,F2,注册双音,A1 A2,,Our first customer
+S2,53,90,Q1,office,manager,ask,经理看销售,经理看报价,F54,压低配乐,A1,,
+S3,90,127,Q1,meter,price,quote,未报价,每月 10 美元,F93,弹音上扬,A2,,
+S4,127,155,Q1,office,rack,point,经理看报价,指向机柜,F130,风扇,A1 A2,,
+S5,155,210,Q1,meter,cost,quote,只有收入,露出每户成本 12 美元,F157,滑音下行,A2,,
+S6,210,251,Q1,office,wide,reckon,待算,总计亏 2 美元,F226,弹簧下沉,A1 A2,,
+S7,251,279,Q2,office,sales,cheer,以为亏钱,以为增长能解决,F254,开场乐句回归,A1,,
+S8,279,311,Q2,meter,total,accelerate,一位客户,一千位客户,F301,停音,A2,,
+S9,311,340,Q2,office,manager,ask,以为听错,确定是人数,F317,环境底声,A1,原来问价格，这回怕人数太多,
+S10,340,444,Q2,office,wide,switch,广告开,关掉后再多一人,F403,F409 再次双音,A1 A2 A3,,

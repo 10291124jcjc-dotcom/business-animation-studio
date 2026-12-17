@@ -1,0 +1,4 @@
+id,name,rights,continuity
+A1,Sales + manager,own,销售在左，经理在右
+A2,Meter / server,own,表头客户数，收入和成本按月每户，净额按月总计
+A3,Ad switch,own,右侧亮绿，按下转红

@@ -1,0 +1,141 @@
+{
+  "movie": "Buffett-1080p.mp4",
+  "srt": "Buffett-1080p.en.srt",
+  "delivery": true,
+  "deep_requested": true,
+  "blockers": [],
+  "review": [
+    "3 captions to review (>2 lines, >42 chars/line, >21 cps or <0.7s)",
+    "Inspect detected intervals in seconds. Black cards, reaction holds and pauses may be intentional."
+  ],
+  "media": {
+    "seconds": 762.25,
+    "video_seconds": 762.25,
+    "audio_seconds": 762.25,
+    "audio_offset_s": 0.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "pixel_format": "yuv420p",
+    "video": "h264",
+    "audio": "aac",
+    "hz": 48000.0,
+    "channels": 2
+  },
+  "subtitles": {
+    "blocks": 278,
+    "last_end_s": 753.609,
+    "review": [
+      {
+        "cue": 34,
+        "at": "00:01:06,400",
+        "lines": 1,
+        "longest": 6,
+        "cps": 9.8,
+        "seconds": 0.61
+      },
+      {
+        "cue": 47,
+        "at": "00:01:31,450",
+        "lines": 1,
+        "longest": 45,
+        "cps": 18.0,
+        "seconds": 2.502
+      },
+      {
+        "cue": 60,
+        "at": "00:01:57,926",
+        "lines": 1,
+        "longest": 7,
+        "cps": 11.0,
+        "seconds": 0.639
+      }
+    ]
+  },
+  "deep": {
+    "black_s": [
+      [
+        16.0,
+        17.542
+      ],
+      [
+        74.125,
+        77.0
+      ],
+      [
+        167.0,
+        168.708
+      ],
+      [
+        201.75,
+        202.958
+      ],
+      [
+        237.125,
+        239.417
+      ],
+      [
+        278.292,
+        279.125
+      ],
+      [
+        362.292,
+        364.542
+      ],
+      [
+        444.5,
+        444.875
+      ],
+      [
+        555.417,
+        556.5
+      ],
+      [
+        666.208,
+        668.75
+      ],
+      [
+        723.042,
+        724.667
+      ],
+      [
+        726.542,
+        727.458
+      ]
+    ],
+    "near_static_s": [
+      [
+        233.625,
+        236.125
+      ],
+      [
+        329.958,
+        332.458
+      ],
+      [
+        380.625,
+        383.125
+      ],
+      [
+        393.375,
+        397.0
+      ],
+      [
+        614.333,
+        621.083
+      ],
+      [
+        694.292,
+        696.792
+      ],
+      [
+        749.542,
+        752.25
+      ]
+    ],
+    "silence_s": [],
+    "integrated_lufs": -16.1,
+    "true_peak_dbtp": -1.8
+  },
+  "status": "review"
+}
